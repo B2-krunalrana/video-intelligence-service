@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "video-intelligence-service"
+version = "0.1.0"
+description = "AI-powered video processing service for transcription, summarization, and structured JSON generation."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [
+  { name = "Krunal", email = "work.krunalrana@gmail.com" }
+]
+requires-python = ">=3.9"
+
+dependencies = [
+  "faster-whisper",
+  "ffmpeg-python",
+  "pandas",
+  "google-generativeai",
+  "python-dotenv",
+  "psutil"
+]
+
+keywords = ["video", "ai", "transcription", "summarization", "metadata", "generative-ai", "python"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Intended Audience :: Developers",
+  "Topic :: Multimedia :: Video :: Conversion"
+]
+
+[project.urls]
+Homepage = "https://github.com/B2-krunalrana/video-intelligence-service"
+Repository = "https://github.com/B2-krunalrana/video-intelligence-service"
+Issues = "https://github.com/B2-krunalrana/video-intelligence-service/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["utils", "uploads"]
+exclude = ["__pycache__", "tests*"]

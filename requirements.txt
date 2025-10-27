@@ -1,0 +1,6 @@
+faster-whisper
+ffmpeg-python
+pandas
+google-generativeai
+python-dotenv
+psutil
